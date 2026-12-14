@@ -101,6 +101,7 @@
 - [Redis Streams Guide](https://redis.io/docs/data-types/streams/) – Deep dive into Streams.
 - [Redis Search Tutorials](https://redis.io/docs/stack/search/) – Full-text and vector search tutorials.
 - [Redis Use Cases](https://redis.io/docs/latest/use/) – Caching, rate limiting, message queues, leaderboards, ML.
+- [Building a Redis Clone in Go](https://www.hassandev.me/blog/series/redis-clone-in-go) – Video series implementing RESP, persistence, transactions, expiry and eviction from scratch.
 
 ## Related Awesome Lists
 
