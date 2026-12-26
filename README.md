@@ -102,6 +102,7 @@
 - [Redis Search Tutorials](https://redis.io/docs/stack/search/) – Full-text and vector search tutorials.
 - [Redis Use Cases](https://redis.io/docs/latest/use/) – Caching, rate limiting, message queues, leaderboards, ML.
 - [Building a Redis Clone in Go](https://www.hassandev.me/blog/series/redis-clone-in-go) – Video series implementing RESP, persistence, transactions, expiry and eviction from scratch.
+- [Redis Support Dates](https://versiondude.net/support/redis) – Table of every Redis release line with release date, latest patch and end-of-life date, refreshed from endoflife.date (page carries one affiliate VPS link).
 
 ## Related Awesome Lists
 
