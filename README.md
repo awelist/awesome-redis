@@ -102,6 +102,7 @@
 - [Redis Search Tutorials](https://redis.io/docs/stack/search/) – Full-text and vector search tutorials.
 - [Redis Use Cases](https://redis.io/docs/latest/use/) – Caching, rate limiting, message queues, leaderboards, ML.
 - [Building a Redis Clone in Go](https://www.hassandev.me/blog/series/redis-clone-in-go) – Video series implementing RESP, persistence, transactions, expiry and eviction from scratch.
+- [VPS 安装 Redis 与安全加固入门](https://vpslu.com/reviews/vps-redis-install-secure-guide-2026-12.html) – Chinese guide to installing Redis on a VPS, keeping it bound to localhost, leaving protected mode on, and setting a password.
 
 ## Related Awesome Lists
 
